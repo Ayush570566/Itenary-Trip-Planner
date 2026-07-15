@@ -1,4 +1,4 @@
-# TravelFlow - Smart Itinerary & Travel Router
+# TravelFlow - AI Powered Itinerary Trip Planner
 
 TravelFlow is a full-stack travel itinerary planning application that helps users generate, view, optimize, and save custom travel routes and itineraries. It integrates maps, location-based interest points, weather forecasts, and premium routes.
 
@@ -115,7 +115,6 @@ The application will open at `http://localhost:5173/`.
 2. **Backend**: The Express backend can be deployed to Node.js hosts like Railway, Render, Fly.io, or Heroku. Remember to add `PORT`, `SUPABASE_URL`, and `SUPABASE_ANON_KEY` to the service variables.
 3. **Database & Auth**: Ensure Row-Level Security (RLS) is enabled in your Supabase dashboard on the `itineraries` table, with matching read/write policies for authenticated users.
 
-# TravelFlow - AI Powered Itinerary Trip Planner
 
 ## 🚀 Live Demo
 
