@@ -114,5 +114,15 @@ The application will open at `http://localhost:5173/`.
 1. **Frontend**: The React application is built on Vite and can be easily built for production using `npm run build` and deployed to static hosting platforms like Vercel, Netlify, or AWS S3. Be sure to configure the frontend environment variables in your deployment dashboard.
 2. **Backend**: The Express backend can be deployed to Node.js hosts like Railway, Render, Fly.io, or Heroku. Remember to add `PORT`, `SUPABASE_URL`, and `SUPABASE_ANON_KEY` to the service variables.
 3. **Database & Auth**: Ensure Row-Level Security (RLS) is enabled in your Supabase dashboard on the `itineraries` table, with matching read/write policies for authenticated users.
-##Demo-Link:
-https://itenary-trip-planner.vercel.app/
+
+# TravelFlow - AI Powered Itinerary Trip Planner
+
+## 🚀 Live Demo
+
+🌐 **Frontend:** https://itenary-trip-planner.vercel.app
+
+🔗 **Backend API:** https://itenary-trip-planner.onrender.com
+
+---
+
+
